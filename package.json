@@ -1,0 +1,16 @@
+{
+  "name": "playwright-javascript-automation-framework",
+  "version": "1.0.0",
+  "description": "End-to-end web automation framework using JavaScript and Playwright Test with Page Object Model and GitHub Actions CI.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:login": "playwright test tests/login.spec.js",
+    "test:inventory": "playwright test tests/inventory.spec.js",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

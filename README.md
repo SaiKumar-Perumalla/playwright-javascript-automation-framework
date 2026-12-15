@@ -54,6 +54,11 @@ npx playwright test tests/login.spec.js
 - `BASE_URL` — application URL (default: `https://www.saucedemo.com`)
 - `DEMO_USERNAME` / `DEMO_PASSWORD` — SauceDemo's publicly documented demo account, used by default; override via environment variables if needed. No personal credentials are stored in this repository.
 
+## Live test report
+
+Latest Playwright HTML report (tests run against the SauceDemo demo site), published to GitHub Pages on every push to `main`: https://saikumar-perumalla.github.io/playwright-javascript-automation-framework/
+
+
 ## CI
 
 GitHub Actions installs Node.js, dependencies and the Chromium browser, then runs `npm test` on every push and pull request to `main`.
